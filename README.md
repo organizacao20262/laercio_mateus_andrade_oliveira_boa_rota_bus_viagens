@@ -10,14 +10,6 @@ Módulo desenvolvido para a startup **BoaRotaBuss** (plataforma de gestão de tr
 - **MySQL 8.0 / MariaDB** com driver **PDO**
 - **HTML5 & CSS3** (Interface responsiva)
 - **Git & GitHub**
-
-## Como Executar o Projeto
-1. Clone este repositório ou extraia a pasta no diretório do servidor local (ex: `htdocs` do XAMPP).
-2. Inicie os serviços **Apache** e **MySQL** no painel do XAMPP.
-3. Abra o **phpMyAdmin** ou **MySQL Workbench** e execute o script `database/banco.sql`.
-4. Caso o seu MySQL utilize senha no usuário `root`, ajuste a variável `$senha` em `src/Model/Conexao.php`.
-5. Acesse no navegador: `http://localhost/BoaRotaBuss/Public/index.php`.
-
 ## Screenshots
 
 ## Transparência de IA
