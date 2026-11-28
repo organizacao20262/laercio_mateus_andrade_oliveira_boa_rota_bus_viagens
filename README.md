@@ -19,7 +19,6 @@ Módulo desenvolvido para a startup **BoaRotaBuss** (plataforma de gestão de tr
 5. Acesse no navegador: `http://localhost/BoaRotaBuss/Public/index.php`.
 
 ## Screenshots
-*(Adicione aqui 1 ou 2 prints da tela funcionando quando testar no laboratório)*
 
 ## Transparência de IA
 Ferramentas de Inteligência Artificial (Gemini) foram utilizadas como apoio técnico, didático e de revisão ao longo da evolução do projeto integrador **BoaRotaBuss**:
